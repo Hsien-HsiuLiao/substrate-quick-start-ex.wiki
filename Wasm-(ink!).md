@@ -1,0 +1,1 @@
+https://docs.polkadot.com/develop/smart-contracts/wasm-ink/
