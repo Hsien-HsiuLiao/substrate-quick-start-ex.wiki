@@ -1,0 +1,1 @@
+https://substrate.io/developers/smart-contracts/
